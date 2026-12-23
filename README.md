@@ -23,7 +23,9 @@ Analisi Liste: Gestione dei partecipanti iscritti per ogni singolo evento.
 Backend (Java/Spring Boot)
 Framework: Spring Boot 4.0.0.
 
-Sicurezza: Spring Security con integrazione JWT (JSON Web Token) per sessioni stateless e sicure.
+Sicurezza: Password cifrate con BCrypt e token JWT (JSON Web Token) generati al login. Il backend verifica il token nell'iscrizione rapida agli eventi e nel controllo dell'iscrizione; l'accesso alle pagine riservate è gestito dal frontend tramite guard.
+
+Limiti noti: Progetto universitario, non pensato per la produzione così com'è. Le altre API, comprese quelle di amministrazione, non verificano ancora token e ruolo lato server.
 
 Database: PostgreSQL gestito tramite Spring Data JPA.
 
@@ -32,8 +34,6 @@ Integrazioni Terze:
 Cloudinary: Per l'hosting e la trasformazione ottimizzata delle immagini.
 
 Groq API: Per alimentare il motore di intelligenza artificiale della chat.
-
-Google OAuth: Supporto per il login tramite account Google.
 
 Frontend (Angular)
 Framework: Angular 20.3.9.
